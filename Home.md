@@ -1,1 +1,1 @@
-[![AsyncDisplayKit](https://github.com/facebook/AsyncDisplayKit/blob/master/docs/assets/logo.png)](http://asyncdisplaykit.org/)
+[![AsyncDisplayKit](https://github.com/facebook/AsyncDisplayKit/blob/gh-pages/static/images/logo.png)](http://asyncdisplaykit.org/)
